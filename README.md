@@ -46,7 +46,10 @@ The analysis uses Python to clean, organize, merge, and visualize sales data to 
 [View full Sales Analysis](aldoori_sales_analysis.ipynb)
 
 ## Project Presentation
-Link to be posted:
+- Link:https://yearuptemp-my.sharepoint.com/:p:/g/personal/maldoori_my_yearupunited_org/IQAIcs8AEYXCT4g18BGXiPqMAYac0D6f6o7GV6bVjWByfFo?e=eigBS3
+
+## Video Presentation
+- 
 
 ## Data Analysis Process
 
