@@ -45,8 +45,10 @@ The analysis uses Python to clean, organize, merge, and visualize sales data to 
 ## Project Notebook
 [View full Sales Analysis](aldoori_sales_analysis.ipynb)
 
-## Project Presentation
-- Link:https://yearuptemp-my.sharepoint.com/:p:/g/personal/maldoori_my_yearupunited_org/IQAIcs8AEYXCT4g18BGXiPqMAYac0D6f6o7GV6bVjWByfFo?e=eigBS3
+## Project Presentation & Video Link
+- PowerPoint: https://yearuptemp-my.sharepoint.com/:p:/g/personal/maldoori_my_yearupunited_org/IQAIcs8AEYXCT4g18BGXiPqMAYac0D6f6o7GV6bVjWByfFo?e=eigBS3
+
+- Video Presentation: https://yearuptemp-my.sharepoint.com/:v:/g/personal/maldoori_my_yearupunited_org/IQB50T7eBgBqR6YVBD-8kerTAVi9aPvcP1wrQHT-Zpo4T20?e=2vIFgF&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
  
 
 ## Data Analysis Process
