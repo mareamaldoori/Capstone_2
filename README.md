@@ -1,8 +1,11 @@
 # EmporiUm Sales Territory Analysis
 
 **Author:** Maream Aldoori
+
 **Project:** Python Capstone 2 – Year Up United
+
 **Assigned Territories:** Florida and Maryland
+
 **Analysis Period:** January 2022 – December 2025
 
 ## Project Overview
@@ -34,7 +37,7 @@ The analysis uses Python to clean, organize, merge, and visualize sales data to 
 | File | Description |
 | --- | --- |
 | StoreSales.csv | In-Store Transactions |
-| StoreDetails.csv | Store locations and territory information |
+| StoreDetail.csv | Store locations and territory information |
 | Products.csv | Product information |
 | ProductCategories.csv | Product categories and subcategories |
 | customer_list.csv | Customer and rewards-related information |
@@ -57,10 +60,10 @@ Link to be posted:
 
 ## Key Findings
 
-Florida has 11 stores, while Maryland has 9 stores.
-Both assigned territories contain a combined total of 20 stores.
-Maryland demonstrates higher monthly sales revenue than Florida across the observed period.
-Monthly sales visualizations help identify changes in revenue and potential marketing opportunities.
+- Florida has 11 stores, while Maryland has 9 stores.
+- Both assigned territories contain a combined total of 20 stores.
+- Maryland demonstrates higher monthly sales revenue than Florida across the observed period.
+- Monthly sales visualizations help identify changes in revenue and potential marketing opportunities.
 
 ## Conclusion
 
